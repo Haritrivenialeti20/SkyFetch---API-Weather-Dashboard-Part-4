@@ -1,0 +1,90 @@
+/* Basic styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.search-section {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+input[type="text"] {
+    padding: 10px;
+    width: 200px;
+    margin-right: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.recent-searches {
+    margin-bottom: 20px;
+}
+
+.recent-searches h3 {
+    margin-bottom: 10px;
+}
+
+#recent-searches-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.recent-search-btn {
+    padding: 8px 12px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.recent-search-btn:hover {
+    background-color: #218838;
+}
+
+#clear-history-btn {
+    margin-top: 10px;
+    background-color: #dc3545;
+}
+
+#clear-history-btn:hover {
+    background-color: #c82333;
+}
+
+.weather-display {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#current-weather, #forecast {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
